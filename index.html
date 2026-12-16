@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f8fc">
+<title>Dexi</title>
+<meta name="claude:search" content="Clickable phone app prototype for a hand-training companion: onboarding, an illustrated Alps journey map, a daily challenge with a mini-game or an everyday-object exercise plus a small everyday task, weekly progress, medication card and profile settings. Blue and white design, switchable between German and English. Similar to a habit or health app prototype.">
+<meta name="description" content="Dexi: tägliche Hand-Challenge für Menschen mit MS. Klickbarer Prototyp.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Dexi">
+<link rel="preload" href="assets/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<div id="stage"><div id="pbox"><div class="phone" id="phone"><div class="scr" id="scr">
+ <div class="island"></div>
+ <div class="sbar"><span>9:41</span><span><svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5.5" width="3" height="6.5" rx="1" fill="currentColor"/><rect x="10" y="3" width="3" height="9" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="12" rx="1" fill="currentColor"/></svg><svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.5" fill="none" stroke="currentColor" opacity=".5"/><rect x="2.5" y="2.5" width="17" height="8" rx="2" fill="currentColor"/><rect x="25" y="4.5" width="1.6" height="4" rx=".8" fill="currentColor" opacity=".5"/></svg></span></div>
+ <div class="pg" id="mapv"><div id="msc"><div class="min" id="min"></div></div>
+   <div class="mtop"><div class="r"><span class="pill" id="pdexi"></span><span class="pill d" id="pdays"></span></div><div class="r2" id="r2"></div></div>
+   <div id="unlb"></div>
+   <div id="mcard" class="off"></div>
+ </div>
+ <div class="pg hide tabpg scrl" id="today"></div>
+ <div class="pg hide tabpg scrl" id="games"></div>
+ <div class="pg hide tabpg scrl" id="plan"></div>
+ <div class="pg hide tabpg scrl" id="prof"></div>
+ <div class="pg hide tabpg scrl" id="summ"></div>
+ <div class="pg hide tabpg scrl" id="week"></div>
+ <div class="pg hide scrl" id="onb"></div>
+ <div class="pg hide" id="game"></div>
+ <nav id="tabs" class="off"></nav>
+ <aside id="side" aria-label="Navigation"></aside>
+ <div id="later"></div>
+ <div id="dim"></div>
+ <div id="sheet"></div>
+ <div id="notif"></div>
+ <div id="toast"></div>
+ <div class="pg" id="splash"></div>
+ <div class="pg hide scrl" id="auth"></div>
+ <div class="homebar"></div>
+</div></div></div></div>
+<script src="tasks.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

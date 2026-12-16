@@ -1,0 +1,1667 @@
+[
+{
+"id": "S01",
+"kat": "Spiel",
+"ic": "music",
+"t": [
+"Fingerklavier",
+"Finger Piano"
+],
+"d": [
+"Dexi spielt eine Melodie auf vier Tasten. Spiel sie nach, in der letzten Runde rückwärts.",
+"Dexi plays a melody on four keys. Play it back, the last round backwards."
+],
+"min": 5,
+"minL": 3,
+"nutzen": "Fingerkoordination, Gedächtnis",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "spielbar",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "piano",
+"tal": 1,
+"tr": [
+"Fingerkoordination, Gedächtnis",
+"Finger coordination, memory"
+],
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S02",
+"kat": "Spiel",
+"ic": "zap",
+"t": [
+"Murmeltier-Alarm",
+"Marmot Pop"
+],
+"d": [
+"Tippe nur die orangen Murmeltiere an und lass die grauen in Ruhe.",
+"Tap only the orange marmots and leave the grey ones alone."
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Reaktion, Fokus",
+"sup": [
+"fat",
+"hand"
+],
+"ruhe": "nein",
+"proto": "spielbar",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "marmot",
+"tal": 1,
+"tr": [
+"Reaktion, Fokus",
+"Reaction, focus"
+],
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S03",
+"kat": "Spiel",
+"ic": "bell-ring",
+"t": [
+"Kuhglocken",
+"Cow Bells"
+],
+"d": [
+"Jede Glocke gehört zu einem Finger. Tippe die Glocke, die gerade läutet.",
+"Each bell belongs to one finger. Tap the bell that is ringing."
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Fingerkontrolle",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "spielbar",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "bells",
+"tal": 1,
+"tr": [
+"Fingerkontrolle",
+"Finger control"
+],
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S04",
+"kat": "Spiel",
+"ic": "compass",
+"t": [
+"Kugelpfad",
+"Tilt Trail"
+],
+"d": [
+"Neig das Handy und roll die Kugel den Bergpfad entlang. Ohne Bewegungssensor steuerst du mit dem Finger.",
+"Tilt the phone to roll the ball along the mountain path. Without a motion sensor you steer with your finger."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Handgelenkskontrolle",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "spielbar",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "tilt",
+"tal": 1,
+"tr": [
+"Handgelenk, ruhige Kontrolle",
+"Wrist, steady control"
+],
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S05",
+"kat": "Spiel",
+"ic": "cable-car",
+"t": [
+"Seilbahn",
+"Cable Car"
+],
+"d": [
+"Halte den Finger gleichmäßig auf dem Bildschirm, damit die Gondel ruhig fährt.",
+"Hold your finger steadily on the screen so the cabin moves smoothly."
+],
+"min": 4,
+"minL": 3,
+"nutzen": "Ruhige, gleichmäßige Kontrolle",
+"sup": [
+"str",
+"fat"
+],
+"ruhe": "nein",
+"proto": "spielbar",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "cable",
+"tal": 2,
+"tr": [
+"Ruhige, gleichmäßige Kontrolle",
+"Calm, steady control"
+],
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S06",
+"kat": "Spiel",
+"ic": "snowflake",
+"t": [
+"Eiskunstlauf",
+"Ice Skater"
+],
+"d": [
+"Fahr mit einem Finger die Acht auf dem Eis nach, ohne die Spur zu verlassen.",
+"Trace the figure 8 on the ice with one finger without leaving the track."
+],
+"min": 5,
+"minL": 3,
+"nutzen": "Präzision, Kontrolle",
+"sup": [
+"hand",
+"str"
+],
+"ruhe": "nein",
+"proto": "spielbar",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "skater",
+"tal": 2,
+"tr": [
+"Präzision, Kontrolle",
+"Precision, control"
+],
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S07",
+"kat": "Spiel",
+"ic": "music",
+"t": [
+"Jodel-Echo",
+"Yodel Echo"
+],
+"d": [
+"Dexi tippt einen Rhythmus vor, du tippst ihn nach.",
+"Dexi taps a rhythm, you tap it back."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Gedächtnis, Rhythmus",
+"sup": [
+"hand",
+"fat"
+],
+"ruhe": "nein",
+"proto": "spielbar",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "yodel",
+"tal": 2,
+"tr": [
+"Rhythmus, Gedächtnis",
+"Rhythm, memory"
+],
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S08",
+"kat": "Spiel",
+"ic": "backpack",
+"t": [
+"Rucksack packen",
+"Pack the Backpack"
+],
+"d": [
+"Merk dir die Reihenfolge der Sachen und pack sie dann nacheinander ein.",
+"Remember the order of the items, then pack them one after another."
+],
+"min": 6,
+"minL": 4,
+"nutzen": "Arbeitsgedächtnis",
+"sup": [
+"org",
+"fat"
+],
+"ruhe": "nein",
+"proto": "spielbar",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "pack",
+"tal": 3,
+"tr": [
+"Arbeitsgedächtnis",
+"Working memory"
+],
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S09",
+"kat": "Spiel",
+"ic": "flower-2",
+"t": [
+"Edelweiß aufblühen",
+"Pinch & Bloom"
+],
+"d": [
+"Zieh das Edelweiß mit zwei Fingern auseinander, bis es blüht, und halte es kurz.",
+"Spread the edelweiss with two fingers until it blooms, then hold it briefly."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Präzise Fingerbewegung",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "spielbar",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "bloom",
+"tal": 3,
+"tr": [
+"Präzise Fingerbewegung",
+"Precise finger movement"
+],
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S10",
+"kat": "Spiel",
+"ic": "hand",
+"t": [
+"Zwei-Hand-Rennen",
+"Two-Hand Race"
+],
+"d": [
+"Linke und rechte Hand tippen abwechselnd auf ihre Bildschirmseite.",
+"Left and right hand take turns tapping their side of the screen."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Koordination beider Hände",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "spielbar",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "twohand",
+"tal": 4,
+"tr": [
+"Koordination beider Hände",
+"Two-hand coordination"
+],
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S11",
+"kat": "Spiel",
+"ic": "mountain",
+"t": [
+"Felswand klettern",
+"Rope Climb"
+],
+"d": [
+"Wisch abwechselnd mit zwei Fingern nach oben und kletter die Wand hinauf.",
+"Swipe up with two fingers in turns to climb the cliff."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Koordination zweier Finger",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "geplant",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "",
+"tal": 0,
+"tr": null,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S12",
+"kat": "Spiel",
+"ic": "map",
+"t": [
+"Alpen-Puzzle",
+"Map Puzzle"
+],
+"d": [
+"Dreh und schieb die Teile einer Alpenkarte mit zwei Fingern an ihren Platz.",
+"Rotate and move the pieces of an Alps map into place with two fingers."
+],
+"min": 4,
+"minL": 3,
+"nutzen": "Räumliches Denken",
+"sup": [
+"org",
+"hand"
+],
+"ruhe": "nein",
+"proto": "geplant",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "",
+"tal": 0,
+"tr": null,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S13",
+"kat": "Spiel",
+"ic": "pen-line",
+"t": [
+"Gipfel-Tippen",
+"Speed Typing"
+],
+"d": [
+"Tipp kurze Bergwörter so schnell und genau wie möglich.",
+"Type short mountain words as fast and accurately as you can."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Tippgeschwindigkeit",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "geplant",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "",
+"tal": 0,
+"tr": null,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S14",
+"kat": "Spiel",
+"ic": "snowflake",
+"t": [
+"Lawine ausweichen",
+"Avalanche Dodge"
+],
+"d": [
+"Neig das Handy nach links und rechts und weich den Schneebällen aus.",
+"Tilt left and right to dodge the snowballs."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Reaktion, Handgelenk",
+"sup": [
+"fat"
+],
+"ruhe": "nein",
+"proto": "geplant (Bewegungssensor)",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "",
+"tal": 0,
+"tr": null,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S15",
+"kat": "Spiel",
+"ic": "snowflake",
+"t": [
+"Schneegestöber",
+"Snow Shake"
+],
+"d": [
+"Schüttel das Handy im Takt, damit es schneit.",
+"Shake the phone in rhythm to make it snow."
+],
+"min": 2,
+"minL": 1,
+"nutzen": "Rhythmus, Handgelenk",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "geplant (Bewegungssensor)",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "",
+"tal": 0,
+"tr": null,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S16",
+"kat": "Spiel",
+"ic": "hand",
+"t": [
+"Ruhige Hand",
+"Steady Hand"
+],
+"d": [
+"Balancier eine Tasse Kakao auf dem Handy, ohne etwas zu verschütten.",
+"Balance a cup of cocoa on the phone without spilling."
+],
+"min": 2,
+"minL": 1,
+"nutzen": "Ruhe in der Hand",
+"sup": [
+"str"
+],
+"ruhe": "nein",
+"proto": "geplant (Bewegungssensor)",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "",
+"tal": 0,
+"tr": null,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S17",
+"kat": "Spiel",
+"ic": "waves",
+"t": [
+"Stiller Bergsee",
+"Mountain Lake"
+],
+"d": [
+"Halte das Handy flach, damit der See 5 bis 15 Sekunden ruhig bleibt.",
+"Keep the phone flat so the lake stays calm for 5 to 15 seconds."
+],
+"min": 2,
+"minL": 1,
+"nutzen": "Ruhe, ruhige Hände",
+"sup": [
+"str"
+],
+"ruhe": "nein",
+"proto": "geplant (Bewegungssensor)",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "",
+"tal": 0,
+"tr": null,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "H01",
+"kat": "Handübung",
+"ic": "circle-dot",
+"t": [
+"Münzturm",
+"Coin tower"
+],
+"d": [
+"Leg 10 Münzen vor dich auf den Tisch.",
+"Put 10 coins on the table in front of you."
+],
+"steps": [
+[
+"Leg {n} Münzen vor dich auf den Tisch.",
+"Stapel sie einzeln zu einem Turm, nur mit Daumen und Zeigefinger.",
+"Bau den Turm wieder ab, jetzt mit der anderen Hand."
+],
+[
+"Put {n} coins on the table in front of you.",
+"Stack them one by one into a tower, using only thumb and index finger.",
+"Take the tower down again, now with the other hand."
+]
+],
+"reps": [
+5,
+10,
+15
+],
+"tr": [
+"Pinzettengriff, Fingerspitzen",
+"Pinch grip, fingertips"
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Pinzettengriff, Fingerspitzen",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "Anleitung",
+"quelle": "Team, bitte mit Ergotherapie abstimmen",
+"safe": true,
+"sensor": false,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "H02",
+"kat": "Handübung",
+"ic": "shirt",
+"t": [
+"Knopf für Knopf",
+"Button by button"
+],
+"d": [
+"Nimm ein Hemd, eine Bluse oder eine Strickjacke mit Knöpfen.",
+"Take a shirt, blouse or cardigan with buttons."
+],
+"steps": [
+[
+"Nimm ein Hemd, eine Bluse oder eine Strickjacke mit Knöpfen.",
+"Knöpf {n} Knöpfe auf und wieder zu.",
+"Langsam ist gut. Genau zählt mehr als schnell."
+],
+[
+"Take a shirt, blouse or cardigan with buttons.",
+"Undo {n} buttons and do them up again.",
+"Slow is fine. Accuracy counts more than speed."
+]
+],
+"reps": [
+3,
+5,
+8
+],
+"tr": [
+"Fingerkoordination, beide Hände",
+"Finger coordination, both hands"
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Fingerkoordination, beide Hände",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "Anleitung",
+"quelle": "Team, bitte mit Ergotherapie abstimmen",
+"safe": true,
+"sensor": false,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "H03",
+"kat": "Handübung",
+"ic": "link",
+"t": [
+"Knoten lösen",
+"Untie the knot"
+],
+"d": [
+"Mach 3 lockere Knoten in einen Schnürsenkel oder ein Band.",
+"Tie 3 loose knots in a shoelace or a ribbon."
+],
+"steps": [
+[
+"Mach {n} lockere Knoten in einen Schnürsenkel oder ein Band.",
+"Löse sie wieder, nur mit den Fingerspitzen.",
+"Zum Schluss eine Schleife binden, wie beim Schuh."
+],
+[
+"Tie {n} loose knots in a shoelace or a ribbon.",
+"Undo them again, using only your fingertips.",
+"Finish by tying a bow, like on a shoe."
+]
+],
+"reps": [
+2,
+3,
+5
+],
+"tr": [
+"Fingerspitzen, Feingefühl",
+"Fingertips, fine control"
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Fingerspitzen, Feingefühl",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "Anleitung",
+"quelle": "Team, bitte mit Ergotherapie abstimmen",
+"safe": true,
+"sensor": false,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "H04",
+"kat": "Handübung",
+"ic": "key",
+"t": [
+"Schlüssel drehen",
+"Turn the key"
+],
+"d": [
+"Halte einen Schlüssel zwischen Daumen und Zeigefinger.",
+"Hold a key between thumb and index finger."
+],
+"steps": [
+[
+"Halte einen Schlüssel zwischen Daumen und Zeigefinger.",
+"Dreh ihn {n}-mal hin und her, wie beim Aufschließen.",
+"Dann das Gleiche mit der anderen Hand."
+],
+[
+"Hold a key between thumb and index finger.",
+"Turn it back and forth {n} times, as if unlocking a door.",
+"Then do the same with the other hand."
+]
+],
+"reps": [
+5,
+10,
+15
+],
+"tr": [
+"Drehbewegung, Griffkraft",
+"Turning movement, grip"
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Drehbewegung, Griffkraft",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "Anleitung",
+"quelle": "Team, bitte mit Ergotherapie abstimmen",
+"safe": true,
+"sensor": false,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "H05",
+"kat": "Handübung",
+"ic": "paperclip",
+"t": [
+"Wäscheklammern",
+"Clothes pegs"
+],
+"d": [
+"Steck 8 Wäscheklammern an den Rand einer Schüssel oder eines Kartons.",
+"Clip 8 clothes pegs onto the rim of a bowl or a box."
+],
+"steps": [
+[
+"Steck {n} Wäscheklammern an den Rand einer Schüssel oder eines Kartons.",
+"Nimm sie wieder ab. Drück jede Klammer mit einem anderen Finger gegen den Daumen.",
+"Wechsel nach der Hälfte die Hand."
+],
+[
+"Clip {n} clothes pegs onto the rim of a bowl or a box.",
+"Take them off again. Press each peg with a different finger against your thumb.",
+"Switch hands halfway through."
+]
+],
+"reps": [
+4,
+8,
+12
+],
+"tr": [
+"Fingerkraft, jeder Finger einzeln",
+"Finger strength, each finger"
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Fingerkraft, jeder Finger einzeln",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "Anleitung",
+"quelle": "Team, bitte mit Ergotherapie abstimmen",
+"safe": true,
+"sensor": false,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "H06",
+"kat": "Handübung",
+"ic": "apple",
+"t": [
+"Bohnen sortieren",
+"Sort the beans"
+],
+"d": [
+"Misch eine Handvoll trockene Bohnen und Nudeln in einer Schale.",
+"Mix a handful of dried beans and pasta in a bowl."
+],
+"steps": [
+[
+"Misch eine Handvoll trockene Bohnen und Nudeln in einer Schale.",
+"Sortier {n} Stück mit zwei Fingern in zwei kleine Schälchen.",
+"Wer mag: mit der anderen Hand weitermachen."
+],
+[
+"Mix a handful of dried beans and pasta in a bowl.",
+"Sort {n} pieces into two small bowls using two fingers.",
+"If you like: carry on with the other hand."
+]
+],
+"reps": [
+10,
+20,
+30
+],
+"tr": [
+"Präzision, Hand-Auge-Koordination",
+"Precision, hand-eye coordination"
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Präzision, Hand-Auge-Koordination",
+"sup": [
+"hand",
+"str"
+],
+"ruhe": "nein",
+"proto": "Anleitung",
+"quelle": "Team, bitte mit Ergotherapie abstimmen",
+"safe": true,
+"sensor": false,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "H07",
+"kat": "Handübung",
+"ic": "backpack",
+"t": [
+"Fühlbeutel",
+"Feel bag"
+],
+"d": [
+"Leg 4 verschiedene kleine Dinge in einen Beutel, z. B. Münze, Knopf, Büroklammer, Schlüssel.",
+"Put 4 different small things in a bag, e.g. a coin, a button, a paper clip, a key."
+],
+"steps": [
+[
+"Leg {n} verschiedene kleine Dinge in einen Beutel, z. B. Münze, Knopf, Büroklammer, Schlüssel.",
+"Greif hinein, ohne zu schauen, und such nur durch Tasten einen bestimmten Gegenstand.",
+"Erst dann rausnehmen und prüfen, ob es der richtige war."
+],
+[
+"Put {n} different small things in a bag, e.g. a coin, a button, a paper clip, a key.",
+"Reach in without looking and find one chosen item by touch alone.",
+"Only then take it out and check whether it was the right one."
+]
+],
+"reps": [
+3,
+4,
+6
+],
+"tr": [
+"Tastsinn",
+"Sense of touch"
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Tastsinn",
+"sup": [
+"hand"
+],
+"ruhe": "nein",
+"proto": "Anleitung",
+"quelle": "Idee, noch von Ergotherapie zu prüfen (Kapitel 3)",
+"safe": true,
+"sensor": true,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "H08",
+"kat": "Handübung",
+"ic": "pen-line",
+"t": [
+"Von Hand schreiben",
+"Write by hand"
+],
+"d": [
+"Nimm Stift und Papier.",
+"Take a pen and paper."
+],
+"steps": [
+[
+"Nimm Stift und Papier.",
+"Schreib deine Einkaufsliste oder einen kurzen Satz von Hand, {n}-mal.",
+"Achte auf ruhige, gleichmäßige Buchstaben, nicht aufs Tempo."
+],
+[
+"Take a pen and paper.",
+"Write your shopping list or a short sentence by hand, {n} times.",
+"Aim for calm, even letters, not speed."
+]
+],
+"reps": [
+1,
+2,
+3
+],
+"tr": [
+"Schreiben, Stifthaltung",
+"Handwriting, pen grip"
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Schreiben, Stifthaltung",
+"sup": [
+"hand",
+"org"
+],
+"ruhe": "nein",
+"proto": "Anleitung",
+"quelle": "Team, bitte mit Ergotherapie abstimmen",
+"safe": true,
+"sensor": false,
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "B01",
+"kat": "Bewegung",
+"ic": "person-standing",
+"t": [
+"Kurzer Spaziergang",
+"Short walk outside"
+],
+"d": [
+"Fünf Minuten draußen oder durch die Wohnung, in deinem Tempo. Umdrehen ist jederzeit erlaubt.",
+"Five minutes outside or around your home at your own pace. Turning back is always fine."
+],
+"min": 5,
+"minL": 3,
+"nutzen": "Ausdauer, frische Luft",
+"sup": [
+"fat",
+"str"
+],
+"hitze": "nein",
+"ruhe": "nein",
+"co": [
+"bp",
+"dia",
+"lip",
+"dep"
+],
+"proto": "als Text",
+"quelle": "Team",
+"ak": "walk",
+"safe": true,
+"diag": "alle"
+},
+{
+"id": "B02",
+"kat": "Bewegung",
+"ic": "person-standing",
+"t": [
+"Spaziergang im Schatten",
+"Walk in the shade"
+],
+"d": [
+"Lieber am kühlen Abend oder im Schatten gehen und eine Flasche Wasser mitnehmen.",
+"Go in the cool evening or in the shade and take a bottle of water."
+],
+"min": 5,
+"minL": 3,
+"nutzen": "Ausdauer ohne Überhitzung",
+"sup": [
+"fat"
+],
+"hitze": "nur bei Hitze",
+"ruhe": "nein",
+"co": [
+"bp",
+"dia",
+"lip"
+],
+"proto": "als Text",
+"quelle": "Team",
+"ak": "walkheat",
+"safe": true,
+"diag": "alle"
+},
+{
+"id": "B03",
+"kat": "Bewegung",
+"ic": "hand",
+"t": [
+"Finger dehnen",
+"Finger stretch"
+],
+"d": [
+"Spreiz die Finger zehnmal weit auseinander und mach dann zehnmal eine lockere Faust. Danach jeden Finger einmal zum Daumen führen.",
+"Spread your fingers wide ten times, then make a loose fist ten times. Then touch each finger to your thumb once."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Beweglichkeit der Finger",
+"sup": [
+"hand"
+],
+"proto": "als Text",
+"quelle": "Team, bitte mit Physio abstimmen",
+"safe": true,
+"co": [],
+"hitze": "ja",
+"ruhe": "ja",
+"diag": "alle"
+},
+{
+"id": "B04",
+"kat": "Bewegung",
+"ic": "activity",
+"t": [
+"Aufstehen und strecken",
+"Stand up and stretch"
+],
+"d": [
+"Steh einmal pro Stunde auf, streck die Arme nach oben und roll die Schultern fünfmal nach hinten.",
+"Once an hour stand up, stretch your arms up and roll your shoulders back five times."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Kreislauf, Haltung",
+"sup": [
+"fat"
+],
+"ruhe": "nein",
+"co": [
+"bp",
+"dia"
+],
+"proto": "als Text",
+"quelle": "Team",
+"safe": true,
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "E01",
+"kat": "Entspannung",
+"ic": "wind",
+"t": [
+"Atmen mit dem Tal",
+"Breathe with the valley"
+],
+"d": [
+"Vier Minuten ruhig ein- und ausatmen, der Kreis auf dem Bildschirm gibt das Tempo vor.",
+"Four minutes of calm breathing, the circle on screen sets the pace."
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Entspannung",
+"sup": [
+"str",
+"fat"
+],
+"co": [
+"dep",
+"anx"
+],
+"proto": "spielbar",
+"quelle": "Team",
+"ak": "breathe",
+"hitze": "ja",
+"ruhe": "ja",
+"diag": "alle"
+},
+{
+"id": "E02",
+"kat": "Entspannung",
+"ic": "hand",
+"t": [
+"Hände entspannen",
+"Relax your hands"
+],
+"d": [
+"Drück die Hände fünf Sekunden fest zusammen und lass dann ganz locker. Das Ganze fünfmal.",
+"Press your hands together firmly for five seconds, then let go completely. Do this five times."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Anspannung lösen",
+"sup": [
+"str",
+"hand"
+],
+"co": [
+"anx"
+],
+"proto": "als Text",
+"quelle": "angelehnt an Progressive Muskelentspannung",
+"hitze": "ja",
+"ruhe": "ja",
+"diag": "alle"
+},
+{
+"id": "E03",
+"kat": "Entspannung",
+"ic": "sun",
+"t": [
+"Drei gute Dinge",
+"Three good things"
+],
+"d": [
+"Denk an drei Dinge, die heute gut waren. Aufschreiben musst du nichts.",
+"Think of three things that went well today. No need to write anything down."
+],
+"min": 2,
+"minL": 1,
+"nutzen": "Stimmung",
+"sup": [
+"str",
+"alone"
+],
+"co": [
+"dep"
+],
+"proto": "als Text",
+"quelle": "Team",
+"hitze": "ja",
+"ruhe": "ja",
+"diag": "alle"
+},
+{
+"id": "E04",
+"kat": "Entspannung",
+"ic": "moon",
+"t": [
+"Bewusste Pause",
+"Planned break"
+],
+"d": [
+"Leg dich fünf Minuten hin oder setz dich bequem, ohne Handy und ohne Bildschirm.",
+"Lie down or sit comfortably for five minutes, without phone or screen."
+],
+"min": 5,
+"minL": 3,
+"nutzen": "Energie einteilen",
+"sup": [
+"fat"
+],
+"co": [
+"dep"
+],
+"proto": "als Text",
+"quelle": "Team",
+"hitze": "ja",
+"ruhe": "ja",
+"diag": "alle"
+},
+{
+"id": "O01",
+"kat": "Organisation",
+"ic": "list-checks",
+"t": [
+"Termin-Check",
+"Appointment check"
+],
+"d": [
+"Schau, ob dein nächster Termin im Kalender steht und wie du hinkommst.",
+"Check that your next appointment is in your calendar and how you get there."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Überblick",
+"sup": [
+"org"
+],
+"ruhe": "nein",
+"co": [
+"thy",
+"bp",
+"dia",
+"lip",
+"mig",
+"lung",
+"ced",
+"pso",
+"bla"
+],
+"proto": "als Text",
+"quelle": "Team",
+"ak": "org",
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "O02",
+"kat": "Organisation",
+"ic": "pill",
+"t": [
+"Medikamente auffüllen",
+"Restock medication"
+],
+"d": [
+"Zähl kurz nach, ob deine Medikamente noch zwei Wochen reichen. Wenn nicht, gleich ein Rezept bestellen.",
+"Check whether your medication lasts two more weeks. If not, order a prescription now."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Keine Lücken bei Medikamenten",
+"sup": [
+"org"
+],
+"ruhe": "nein",
+"co": [
+"thy",
+"bp",
+"dia",
+"lip",
+"dep"
+],
+"proto": "als Text",
+"quelle": "Team",
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "O03",
+"kat": "Organisation",
+"ic": "clipboard-list",
+"t": [
+"Drei Fragen für die Neurologin",
+"Three questions for your neurologist"
+],
+"d": [
+"Überleg dir drei Fragen für deinen nächsten Termin. Notier sie dir im Handy.",
+"Think of three questions for your next appointment. Note them on your phone."
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Termin vorbereiten",
+"sup": [
+"org"
+],
+"diag": [
+"lt1",
+"m15"
+],
+"ruhe": "nein",
+"proto": "als Text",
+"quelle": "Team",
+"track": "new",
+"co": [],
+"hitze": "ja"
+},
+{
+"id": "O04",
+"kat": "Organisation",
+"ic": "battery-low",
+"t": [
+"Energie einteilen",
+"Plan your energy"
+],
+"d": [
+"Such dir die drei wichtigsten Dinge für heute aus. Alles andere darf warten.",
+"Pick the three most important things for today. Everything else can wait."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Fatigue-Management",
+"sup": [
+"fat",
+"org"
+],
+"co": [
+"dep"
+],
+"proto": "als Text",
+"quelle": "Team",
+"hitze": "ja",
+"ruhe": "ja",
+"diag": "alle"
+},
+{
+"id": "O05",
+"kat": "Organisation",
+"ic": "file-text",
+"t": [
+"Eine Mappe für Befunde",
+"A folder for your reports"
+],
+"d": [
+"Leg einen Ordner oder eine Mappe im Handy an, in die alle Arztbriefe und Befunde kommen. Ein Schritt reicht für heute.",
+"Create a folder, paper or on your phone, for all doctor’s letters and results. One step is enough for today."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Überblick am Anfang",
+"sup": [
+"org"
+],
+"diag": [
+"lt1"
+],
+"ruhe": "nein",
+"proto": "als Text",
+"quelle": "Team",
+"track": "new",
+"co": [],
+"hitze": "ja"
+},
+{
+"id": "O06",
+"kat": "Organisation",
+"ic": "users",
+"t": [
+"Wer ist für was zuständig?",
+"Who does what?"
+],
+"d": [
+"Schreib dir auf, wer deine Neurologin ist, wer deine Hausärztin ist und wie du beide erreichst.",
+"Write down who your neurologist is, who your GP is and how to reach both."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Überblick am Anfang",
+"sup": [
+"org"
+],
+"diag": [
+"lt1"
+],
+"ruhe": "nein",
+"proto": "als Text",
+"quelle": "Team",
+"track": "new",
+"co": [],
+"hitze": "ja"
+},
+{
+"id": "O07",
+"kat": "Organisation",
+"ic": "calendar-days",
+"t": [
+"Monats-Check",
+"Monthly check"
+],
+"d": [
+"Einmal im Monat: Reichen Rezepte und Medikamente? Stehen alle Termine für die nächsten vier Wochen im Kalender?",
+"Once a month: are prescriptions and medication enough? Are all appointments for the next four weeks in your calendar?"
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Routine für Langzeit-MS",
+"sup": [
+"org"
+],
+"diag": [
+"m15",
+"gt5"
+],
+"ruhe": "nein",
+"proto": "als Text",
+"quelle": "Team",
+"track": "long",
+"co": [],
+"hitze": "ja"
+},
+{
+"id": "O08",
+"kat": "Organisation",
+"ic": "scan",
+"t": [
+"Quartals-Check",
+"Quarterly check"
+],
+"d": [
+"Ist ein Termin bei der Neurologin, ein MRT oder ein Blutbild in den nächsten drei Monaten fällig? Einmal kurz eintragen.",
+"Is a neurology appointment, an MRI or a blood test due in the next three months? Add it to your calendar once."
+],
+"min": 4,
+"minL": 2,
+"nutzen": "Routine für Langzeit-MS",
+"sup": [
+"org"
+],
+"diag": [
+"m15",
+"gt5"
+],
+"ruhe": "nein",
+"proto": "als Text",
+"quelle": "Team",
+"track": "long",
+"co": [],
+"hitze": "ja"
+},
+{
+"id": "W01",
+"kat": "Wissen",
+"ic": "info",
+"t": [
+"Was ist ein Schub?",
+"What is a relapse?"
+],
+"d": [
+"Von einem Schub spricht man, wenn neue oder deutlich stärkere Beschwerden mindestens 24 Stunden anhalten. Dann solltest du dich bei deiner Neurologin melden.",
+"A relapse means new or clearly worse symptoms lasting at least 24 hours. If that happens, contact your neurologist."
+],
+"min": 2,
+"minL": 2,
+"nutzen": "Wissen",
+"sup": "alle",
+"diag": [
+"lt1"
+],
+"proto": "als Text",
+"quelle": "DMSG, Leitlinie MS (bitte prüfen)",
+"co": [],
+"hitze": "ja",
+"ruhe": "ja"
+},
+{
+"id": "W02",
+"kat": "Wissen",
+"ic": "thermometer-sun",
+"t": [
+"Warum Hitze müde macht",
+"Why heat makes you tired"
+],
+"d": [
+"Bei MS können Beschwerden bei Wärme kurz stärker werden, zum Beispiel nach dem Duschen oder bei Sommerhitze. Das heißt Uhthoff-Phänomen und geht beim Abkühlen wieder weg.",
+"With MS, symptoms can briefly get worse in the heat, for example after a hot shower. This is called Uhthoff’s phenomenon and passes once you cool down."
+],
+"min": 2,
+"minL": 2,
+"nutzen": "Wissen",
+"sup": "alle",
+"diag": [
+"lt1",
+"m15"
+],
+"hitze": "nur bei Hitze",
+"proto": "als Text",
+"quelle": "DMSG (bitte prüfen)",
+"co": [],
+"ruhe": "ja"
+},
+{
+"id": "W03",
+"kat": "Wissen",
+"ic": "battery-low",
+"t": [
+"Fatigue verstehen",
+"Understanding fatigue"
+],
+"d": [
+"Fatigue ist eine starke Erschöpfung, die nicht vom Schlaf allein besser wird. Viele Menschen mit MS kennen sie. Pausen einplanen hilft oft mehr als durchhalten.",
+"Fatigue is deep exhaustion that sleep alone does not fix. Many people with MS know it. Planning breaks often helps more than pushing through."
+],
+"min": 2,
+"minL": 2,
+"nutzen": "Wissen",
+"sup": [
+"fat"
+],
+"diag": [
+"lt1",
+"m15"
+],
+"co": [
+"dep"
+],
+"proto": "als Text",
+"quelle": "DMSG (bitte prüfen)",
+"hitze": "ja",
+"ruhe": "ja"
+},
+{
+"id": "W04",
+"kat": "Wissen",
+"ic": "syringe",
+"t": [
+"Impfstatus prüfen",
+"Check your vaccinations"
+],
+"d": [
+"Manche MS-Therapien schwächen die Abwehr. Frag bei deinem nächsten Termin, ob deine Impfungen aktuell sind.",
+"Some MS therapies weaken the immune system. Ask at your next appointment whether your vaccinations are up to date."
+],
+"min": 2,
+"minL": 2,
+"nutzen": "Infektschutz",
+"sup": [
+"org"
+],
+"proto": "als Text",
+"quelle": "Fachinformation der Therapien (bitte prüfen)",
+"med": "immun",
+"co": [],
+"hitze": "ja",
+"ruhe": "ja",
+"diag": "alle"
+},
+{
+"id": "W05",
+"kat": "Wissen",
+"ic": "scan",
+"t": [
+"Was beim MRT passiert",
+"What happens in an MRI"
+],
+"d": [
+"Ein MRT dauert meist 20 bis 45 Minuten und ist laut, aber schmerzfrei. Nimm am besten Ohrstöpsel mit oder frag nach Kopfhörern.",
+"An MRI usually takes 20 to 45 minutes and is loud but painless. Bring earplugs or ask for headphones."
+],
+"min": 2,
+"minL": 2,
+"nutzen": "Weniger Unsicherheit",
+"sup": [
+"str"
+],
+"diag": [
+"lt1"
+],
+"co": [
+"anx"
+],
+"proto": "als Text",
+"quelle": "Team (bitte prüfen)",
+"hitze": "ja",
+"ruhe": "ja"
+},
+{
+"id": "A01",
+"kat": "Austausch",
+"ic": "camera",
+"t": [
+"Schau bei MS-Kreisen vorbei",
+"Drop by MS communities"
+],
+"d": [
+"Ein Blick in die Community genügt heute, zum Beispiel unter #multiplesklerose auf Instagram.",
+"A look at the community is enough today, for example #multiplesklerose on Instagram."
+],
+"min": 5,
+"minL": 3,
+"nutzen": "Nicht allein sein",
+"sup": [
+"alone"
+],
+"co": [
+"dep",
+"anx"
+],
+"proto": "als Text mit Links",
+"quelle": "Lisa",
+"ak": "comm",
+"hitze": "ja",
+"ruhe": "ja",
+"diag": "alle"
+},
+{
+"id": "A02",
+"kat": "Austausch",
+"ic": "users",
+"t": [
+"Gruppe in deiner Nähe",
+"A group near you"
+],
+"d": [
+"Schau auf dmsg.de nach einer Selbsthilfegruppe in deiner Nähe. Anschauen reicht, hingehen musst du nicht.",
+"Look for a self-help group near you on dmsg.de. Just looking is enough."
+],
+"min": 5,
+"minL": 3,
+"nutzen": "Kontakt vor Ort",
+"sup": [
+"alone"
+],
+"diag": [
+"lt1",
+"m15"
+],
+"co": [
+"dep"
+],
+"proto": "als Text mit Link",
+"quelle": "DMSG",
+"url": "https://www.dmsg.de",
+"hitze": "ja",
+"ruhe": "ja"
+},
+{
+"id": "A03",
+"kat": "Austausch",
+"ic": "phone",
+"t": [
+"Nachricht an jemanden",
+"Message someone"
+],
+"d": [
+"Schreib heute einer Person, die dir guttut. Ein kurzes Hallo genügt.",
+"Send a message to someone who is good for you. A short hello is enough."
+],
+"min": 2,
+"minL": 1,
+"nutzen": "Kontakt halten",
+"sup": [
+"alone",
+"str"
+],
+"co": [
+"dep",
+"anx"
+],
+"proto": "als Text",
+"quelle": "Team",
+"hitze": "ja",
+"ruhe": "ja",
+"diag": "alle"
+},
+{
+"id": "A04",
+"kat": "Austausch",
+"ic": "globe",
+"t": [
+"Im Forum lesen",
+"Read in a forum"
+],
+"d": [
+"Lies im AMSEL-Forum, wie andere mit einem Thema umgehen, das dich gerade beschäftigt.",
+"Read in the AMSEL forum how others deal with something that is on your mind."
+],
+"min": 5,
+"minL": 3,
+"nutzen": "Erfahrungen anderer",
+"sup": [
+"alone"
+],
+"proto": "als Text mit Link",
+"quelle": "AMSEL e.V.",
+"url": "https://www.amsel.de",
+"co": [],
+"hitze": "ja",
+"ruhe": "ja",
+"diag": "alle"
+},
+{
+"id": "R01",
+"kat": "Behandlungstag",
+"ic": "syringe",
+"t": [
+"Heute ist Behandlungstag",
+"Treatment day"
+],
+"d": [
+"Deine einzige Aufgabe ist der Termin. Danach ruh dich aus, der Tag zählt voll.",
+"Your only task is the appointment. Rest afterwards, the day counts in full."
+],
+"min": 0,
+"minL": 0,
+"nutzen": "Druck rausnehmen",
+"sup": "alle",
+"proto": "spielbar",
+"quelle": "Team",
+"co": [],
+"hitze": "ja",
+"ruhe": "ja",
+"diag": "alle"
+},
+{
+"id": "R02",
+"kat": "Ruhemodus",
+"ic": "moon",
+"t": [
+"Ausruhen zählt",
+"Resting counts"
+],
+"d": [
+"Bei neuen oder stärkeren Beschwerden pausieren alle Aufgaben. Jeder Tag zählt trotzdem.",
+"With new or worse symptoms all tasks pause. Every day still counts."
+],
+"min": 0,
+"minL": 0,
+"nutzen": "Schutz bei Schub",
+"sup": "alle",
+"proto": "spielbar",
+"quelle": "Team",
+"co": [],
+"hitze": "ja",
+"ruhe": "ja",
+"diag": "alle"
+}
+]

@@ -1,0 +1,15 @@
+{
+  "name": "dexi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dexi: daily hand training for people with MS (university prototype)",
+  "scripts": {
+    "start": "node backend/local-server.mjs",
+    "tasks": "python3 tools/taskdb.py"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.0"
+  },
+  "engines": { "node": ">=18" }
+}

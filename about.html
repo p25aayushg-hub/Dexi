@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Dexi</title>
+<meta name="claude:search" content="Website for a hand-training app prototype for people living with multiple sclerosis, with the working app embedded in a phone frame. It explains the problem, how a day with the app works, features, two personas, pricing, research background and the student team. Alpine illustration in blue, white and orange, switchable between English and German.">
+<meta name="description" content="Dexi turns hand training into a short daily game for people living with MS. University prototype, not a medical device.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Inter;font-style:normal;font-display:swap;font-weight:100 900;src:url(assets/inter-latin-wght-normal.woff2) format('woff2')}
+:root{color-scheme:light;--navy:#0b2559;--blue:#1a56c4;--sky:#67b0fc;--pale:#e8f3fe;--or:#f0954a;--ort:#fdebd9;--ink:#0b2559;--mut:#4b5b70;--bg:#ffffff;--line:#dfe7f0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4.4vw,46px);font-weight:800}
+h3{font-size:20px;font-weight:700;line-height:1.25;letter-spacing:-.01em}
+p{margin:0}
+a{color:var(--blue)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--or);color:#2b1500}.btn.s{background:rgba(255,255,255,.14);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.sec{padding:clamp(64px,8vw,104px) 0}
+.lead{font-size:clamp(18px,1.6vw,20px);color:var(--mut);max-width:62ch;margin-top:16px}
+.ico{width:24px;height:24px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="site">
+
+<style>
+header{position:sticky;top:0;z-index:20;background:rgba(11,37,89,.92);backdrop-filter:saturate(160%) blur(12px);-webkit-backdrop-filter:saturate(160%) blur(12px);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:22px}
+.logo img{width:30px;height:auto}
+nav.top{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}nav.top::-webkit-scrollbar{display:none}
+nav.top a{color:#d9e6f7;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:8px;white-space:nowrap}
+nav.top a:hover{background:rgba(255,255,255,.1);color:#fff}
+.btn.sm{min-height:40px;padding:0 16px;font-size:15px}
+.lg{display:flex;background:rgba(255,255,255,.12);border-radius:10px;padding:3px}
+.lg button{border:0;background:none;color:#cfe0f5;font:700 13px Inter,sans-serif;padding:8px 10px;border-radius:8px;min-height:36px;cursor:pointer}
+.lg button.on{background:#fff;color:var(--navy)}
+@media(max-width:900px){nav.top{display:none}header .btn.sm{margin-left:auto}}
+</style>
+<header><div class="wrap">
+ <a class="logo" href="#top"><img src="assets/logo-mark.webp" alt="">Dexi</a>
+ <nav class="top" aria-label="Sections">
+  <a href="#day" data-de="So funktioniert's">How it works</a>
+  <a href="#features" data-de="Funktionen">Features</a>
+  <a href="#who" data-de="Für wen">Who it's for</a>
+  <a href="#price" data-de="Preis">Pricing</a>
+  <a href="#evidence" data-de="Forschung">Research</a>
+  <a href="#team">Team</a>
+ </nav>
+ <a class="btn p sm" href="index.html" data-de="Zur App">Open the app</a>
+ <div class="lg" role="group" aria-label="Language"><button data-l="en" class="on">EN</button><button data-l="de">DE</button></div>
+</div></header>
+
+<style>
+.hero{position:relative;color:#fff;background:linear-gradient(180deg,#0b2559 0%,#173f86 46%,#2f6fc4 78%,#6aa9e8 100%);overflow:hidden}
+.hero svg.mt{position:absolute;left:0;right:0;bottom:0;width:100%;height:58%;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding-top:56px;padding-bottom:64px}
+.hero h1{font-size:clamp(40px,6vw,68px);font-weight:800;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:#ffc48f}
+.hero .lead{color:#dbe8f8}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .note{margin-top:22px;font-size:14px;color:#cfe0f5;display:flex;gap:8px;align-items:center}
+.phone{justify-self:center;position:relative;width:min(360px,86vw);aspect-ratio:390/800;border-radius:52px;background:#0d141d;padding:11px;box-shadow:0 40px 80px -30px rgba(3,15,40,.8),0 0 0 2px #2a3542 inset}
+.phone iframe{width:100%;height:100%;border:0;border-radius:42px;background:#f4f8fc;display:block}
+.phone .open{position:absolute;left:50%;bottom:-48px;transform:translateX(-50%);color:#fff;font-weight:600;font-size:14px;white-space:nowrap;text-decoration:none;background:rgba(11,37,89,.6);padding:8px 14px;border-radius:999px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-bottom:90px}.phone{margin-top:12px}}
+</style>
+<section class="hero" id="top">
+ <svg class="mt" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <path d="M0 330 L160 200 L250 250 L420 90 L520 170 L610 120 L760 30 L880 150 L960 110 L1120 210 L1250 120 L1440 220 V520 H0Z" fill="#5f8fcf" opacity=".4"/>
+  <path d="M1250 120 L1280 154 L1262 152 L1248 168 L1236 152 L1222 156Z" fill="#fff" opacity=".9"/>
+  <path d="M0 400 L200 290 L330 340 L520 230 L700 330 L860 260 L1040 340 L1220 270 L1440 330 V520 H0Z" fill="#3d6aa8" opacity=".75"/>
+  <path d="M0 450 C240 400 480 390 720 420 C960 450 1200 400 1440 410 V520 H0Z" fill="#2b5a3f"/>
+  <path d="M0 490 C300 460 700 470 1440 470 V520 H0Z" fill="#1f4530"/>
+  <path d="M90 500 C260 470 340 430 470 400 C600 370 640 310 720 280" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="4 10" stroke-linecap="round" opacity=".8"/>
+  <circle cx="720" cy="280" r="9" fill="#f0954a" stroke="#fff" stroke-width="3"/>
+ </svg>
+ <div class="wrap">
+  <div>
+   <h1><span data-de="Du hast MS.">You may have MS.</span><br><em data-de="Aber sie definiert dich nicht.">But it doesn't define you.</em></h1>
+   <p class="lead" data-de="Dexi macht Handtraining zu einer kurzen Challenge am Tag: ein Mini-Spiel oder eine Übung mit Alltagsgegenständen, dazu eine kleine Aufgabe für den Alltag. Jeder Tag ist ein Schritt auf einer Reise über die Alpen, ohne Druck.">Dexi turns hand training into a short daily challenge: a mini-game or an exercise with everyday objects, plus one small task for everyday life. Every day is a step on a journey across the Alps, with no pressure.</p>
+   <div class="cta"><a class="btn p" href="index.html" data-de="App öffnen">Open the app</a><a class="btn s" href="index.html#games" data-de="Gleich die Spiele spielen">Play the games now</a></div>
+   <p class="note"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span data-de="Prototyp aus einem Uni-Projekt. Kein Medizinprodukt, keine medizinischen Versprechen.">University prototype. Not a medical device, no medical claims.</span></p>
+  </div>
+  <div class="phone" id="demo"><iframe id="appf" src="index.html#en" title="Dexi app demo" loading="eager"></iframe><a class="open" href="index.html" id="openfull" data-de="Im Vollbild öffnen ↗">Open full screen ↗</a></div>
+ </div>
+</section>
+
+<style>
+.prob{background:#fff}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:44px;border-top:2px solid var(--navy)}
+.figs div{padding:22px 20px 0 0}
+.figs b{display:block;font-size:clamp(34px,4vw,52px);font-weight:800;letter-spacing:-.03em;color:var(--blue);line-height:1}
+.figs span{display:block;margin-top:10px;font-weight:600}
+.figs small{display:block;margin-top:6px;color:var(--mut);font-size:13px}
+.tasks{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.tasks span{background:var(--pale);color:var(--navy);font-weight:600;padding:10px 16px;border-radius:999px;font-size:15px}
+@media(max-width:800px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div{padding-bottom:10px}}
+</style>
+<section class="sec prob" id="problem"><div class="wrap">
+ <h2 data-de="Kleine Handgriffe werden schwer. Und zwischen zwei Terminen ist man oft allein.">Small things get hard. And between appointments you are often on your own.</h2>
+ <p class="lead" data-de="MS beginnt oft im jungen Erwachsenenalter. Schon leichte Einschränkungen der Feinmotorik stören den Alltag. Regelmäßiges Üben hilft, aber Fatigue, schwankende Beschwerden und ein voller Kalender machen es schwer, dranzubleiben.">MS often starts in young adulthood. Even mild problems with fine motor skills get in the way of daily life. Regular training helps, but fatigue, changing symptoms and a full calendar make it hard to keep going.</p>
+ <div class="figs">
+  <div><b>280,000</b><span data-de="Menschen mit MS in Deutschland">people with MS in Germany</span><small>DMSG 2024</small></div>
+  <div><b>2 in 3</b><span data-de="haben Einschränkungen an Hand oder Arm">have hand or arm impairments</span><small>Spooren et al. 2012</small></div>
+  <div><b>15,000</b><span data-de="neue Diagnosen pro Jahr">new diagnoses a year</span><small>DMSG 2024</small></div>
+  <div><b>33</b><span data-de="Jahre: Durchschnittsalter bei Diagnose">years: average age at diagnosis</span><small>DMSG 2024</small></div>
+ </div>
+ <div class="tasks"><span data-de="Schreiben und Tippen">Writing and typing</span><span data-de="Knöpfe schließen">Doing up buttons</span><span data-de="Besteck halten">Using cutlery</span><span data-de="Münzen und Schlüssel greifen">Handling coins and keys</span></div>
+</div></section>
+
+<style>
+.day{background:var(--pale)}
+.steps{padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:44px;counter-reset:s;position:relative}
+.steps li{list-style:none;background:#fff;border-radius:18px;padding:24px 22px;position:relative}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;margin-bottom:16px}
+.steps li.hl{background:var(--navy);color:#fff}.steps li.hl::before{background:var(--or);color:#2b1500}.steps li.hl p{color:#d7e4f5}
+.steps p{color:var(--mut);margin-top:8px;font-size:16px}
+.split{display:flex;gap:8px;margin-top:14px}.split span{flex:1;border-radius:10px;padding:8px 10px;font-size:13px;font-weight:700}
+.split .a{background:var(--or);color:#2b1500;flex:3}.split .b{background:#4c7ff0;color:#fff;flex:2}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="sec day" id="day"><div class="wrap">
+ <h2 data-de="Ein Tag mit Dexi dauert ein paar Minuten.">A day with Dexi takes a few minutes.</h2>
+ <p class="lead" data-de="Eine erledigte Aufgabe reicht, damit der Tag zählt. Ruhetage und Behandlungstage zählen auch. Nichts wird zurückgesetzt.">One finished task is enough for the day to count. Rest days and treatment days count too. Nothing ever resets.</p>
+ <ol class="steps">
+  <li><h3 data-de="Dexi öffnen">Open Dexi</h3><p data-de="Die Alpenkarte zeigt deinen Weg und den heutigen Abschnitt.">The Alps map shows your path and today's stretch.</p></li>
+  <li><h3 data-de="Kurzer Check-in">Quick check-in</h3><p data-de="Sonnig, wolkig oder neblig. Wenig Energie macht die Challenge kürzer. Überspringen geht immer.">Sunny, cloudy or foggy. Low energy makes the challenge shorter. You can always skip it.</p></li>
+  <li class="hl"><h3 data-de="Die Tages-Challenge">The daily challenge</h3><p data-de="Eine Aufgabe für die Hände und eine kleine für den Alltag.">One task for your hands and a small one for everyday life.</p><div class="split"><span class="a" data-de="60 % Hände">60% hands</span><span class="b" data-de="40 % Alltag">40% everyday</span></div></li>
+  <li><h3 data-de="Rückmeldung und ein Schritt weiter">Feedback and a step forward</h3><p data-de="Zu leicht, genau richtig, zu schwer: Dexi passt die nächste Übung an. Dein Wanderer läuft weiter.">Too easy, just right, too hard: Dexi adjusts the next exercise. Your hiker moves on.</p></li>
+ </ol>
+</div></section>
+
+<style>
+.feat .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);margin-top:44px;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.feat .grid>div{background:#fff;padding:26px 24px}
+.feat .grid svg{color:var(--blue);margin-bottom:14px}
+.feat .grid p{color:var(--mut);margin-top:8px;font-size:16px}
+.feat .grid>div.k{background:var(--navy);color:#fff}.feat .grid>div.k p{color:#d7e4f5}.feat .grid>div.k svg{color:var(--or)}
+.games{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.games span{font-size:13px;font-weight:600;background:rgba(255,255,255,.12);padding:6px 10px;border-radius:8px}
+@media(max-width:900px){.feat .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.feat .grid{grid-template-columns:1fr}}
+</style>
+<section class="sec feat" id="features"><div class="wrap">
+ <h2 data-de="Training mit klarem Ziel, verpackt als Spiel.">Training with a clear purpose, wrapped as a game.</h2>
+ <p class="lead" data-de="Dexi ist kein Spiel nebenbei. Jede Übung sagt, was sie trainiert, und Spiele zeigen nur Punkte und persönliche Rekorde. Dexi misst keine Symptome.">Dexi is not a game for its own sake. Every exercise says what it trains, and games show only scores and personal records. Dexi measures no symptoms.</p>
+ <div class="grid">
+  <div class="k"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/></svg><h3 data-de="10 Mini-Spiele zum Spielen">10 playable mini-games</h3><p data-de="Tippen, wischen, spreizen, halten, neigen. Jedes Spiel trainiert etwas anderes und hat eine leichte und eine schwere Stufe.">Tap, swipe, pinch, hold, tilt. Each game trains something different and has a light and a hard level.</p><div class="games"><span data-de="Fingerklavier">Finger Piano</span><span data-de="Kuhglocken">Cow Bells</span><span data-de="Kugelpfad">Tilt Trail</span><span data-de="Edelweiß">Pinch &amp; Bloom</span><span data-de="Zwei-Hand-Rennen">Two-Hand Race</span><span data-de="+ 5 weitere">+ 5 more</span></div></div>
+  <div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="1"/></svg><h3 data-de="Übungen mit Alltagsgegenständen">Exercises with everyday objects</h3><p data-de="Münzen stapeln, Knöpfe schließen, Knoten lösen, Wäscheklammern, ein Fühlbeutel für den Tastsinn. Mit Schritten und Sicherheitshinweis.">Stack coins, do up buttons, untie knots, clothes pegs, a feel bag for the sense of touch. With steps and a safety note.</p></div>
+  <div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><h3 data-de="Passt sich deinem Tag an">Adapts to your day</h3><p data-de="Rückmeldung nach jeder Übung, ein Knopf für „heute zu viel“ bei jeder Aufgabe, kürzere Aufgaben an Nebeltagen.">Feedback after every exercise, a "too much today" button on every task, shorter tasks on foggy days.</p></div>
+  <div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg><h3 data-de="Eine Reise über die Alpen">A journey across the Alps</h3><p data-de="Jeder Tag ist ein Schritt. Neue Täler bringen neue Spiele und Gipfel-Pins. Keine Serien, die reißen können.">Every day is a step. New valleys bring new games and summit pins. No streaks that can break.</p></div>
+  <div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg><h3 data-de="Medikamente und Termine">Medication and appointments</h3><p data-de="Einnahmen zum Abhaken, Behandlungstage werden zur Aufgabe des Tages, eine Zusammenfassung für die Neurologin.">Doses to tick off, treatment days become the task of the day, a summary for the neurologist.</p></div>
+  <div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"/><path d="M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2"/><path d="M9 20h6"/></svg><h3 data-de="Für jede Hand gemacht">Made for every hand</h3><p data-de="Große Tippflächen, Textgröße, hoher Kontrast, Vorlesen, einfache Bedienung und langsames Spieltempo.">Large tap targets, text size, high contrast, read aloud, easy controls and slow game speed.</p></div>
+ </div>
+</div></section>
+
+<style>
+.who{background:var(--navy);color:#fff}
+.who .lead{color:#cfdcee}
+.pers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:44px}
+.pers article{background:#14336f;border-radius:20px;padding:28px;display:grid;grid-template-columns:72px 1fr;gap:18px;align-items:start}
+.pers .av{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-size:30px;font-weight:800;color:#fff}
+.pers h3{font-size:24px}.pers .meta{color:#b8cbe6;font-size:15px;margin-top:4px}
+.pers blockquote{margin:16px 0 0;font-size:19px;font-weight:600;line-height:1.4;color:#fff}
+.pers ul{margin:14px 0 0;padding-left:18px;color:#cfdcee;font-size:15.5px}
+.pers .try{margin-top:18px;background:#fff;color:var(--navy)}
+.who .lbl{margin-top:18px;font-size:13px;color:#9fb5d6}
+@media(max-width:800px){.pers{grid-template-columns:1fr}.pers article{grid-template-columns:1fr}}
+</style>
+<section class="sec who" id="who"><div class="wrap">
+ <h2 data-de="Für junge Erwachsene mit MS, die selbst etwas tun wollen.">For young adults with MS who want to do something themselves.</h2>
+ <p class="lead" data-de="Meist zwischen 20 und 40, früh im Verlauf, mit leichten Beschwerden an den Händen, gerade ohne Therapie: entweder frisch diagnostiziert und wartend, oder die Therapie ist vorbei.">Mostly 20 to 40, early on, with mild hand symptoms, currently without therapy: either newly diagnosed and waiting, or therapy has ended.</p>
+ <div class="pers">
+  <article><span class="av" style="background:#f0954a">L</span><div><h3>Lena, 26</h3><p class="meta" data-de="Masterstudentin in Münster, seit 2 Monaten diagnostiziert">Master's student in Münster, diagnosed 2 months ago</p>
+   <blockquote data-de="„Ich will nicht einfach drei Monate warten. Was kann ich heute tun?“">"I don't want to just wait three months. What can I do today?"</blockquote>
+   <ul><li data-de="Noch keine Therapie, nächster Termin in 3 Monaten">No therapy yet, next appointment in 3 months</li><li data-de="Dexi macht aus Wartezeit Trainingszeit, mit leichteren Tagen, wenn der Kopf neblig ist">Dexi turns waiting time into training time, with lighter days when her head feels foggy</li></ul>
+   <a class="btn try" href="index.html#lena" data-de="Demo als Lena">Try the demo as Lena</a></div></article>
+  <article><span class="av" style="background:#4c7ff0">J</span><div><h3>Jacob, 38</h3><p class="meta" data-de="Projektmanager und Vater von zwei Kindern in Aachen">Project manager and father of two in Aachen</p>
+   <blockquote data-de="„Ich will allein weitertrainieren, und es soll flexibel sein.“">"I want to keep training on my own, and I'd like it to be flexible."</blockquote>
+   <ul><li data-de="Diagnose vor 3 Jahren, Physiotherapie vor einem Jahr beendet">Diagnosed 3 years ago, physiotherapy ended a year ago</li><li data-de="Kurze Spiele zwischen Terminen, ein Wochenrückblick zeigt, dass er dranbleibt">Short games between meetings, a weekly view shows he is on track</li></ul>
+   <a class="btn try" href="index.html#jacob" data-de="Demo als Jacob">Try the demo as Jacob</a></div></article>
+ </div>
+ <p class="lbl" data-de="Proto-Personas aus Literatur und Teamrecherche, keine echten Nutzer:innen. Sie werden noch in Interviews geprüft.">Proto-personas based on literature and team research, not real users. They will be checked in interviews.</p>
+</div></section>
+
+<style>
+.price .tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px;align-items:stretch}
+.tier{border:2px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column}
+.tier small{font-weight:700;color:var(--mut);font-size:14px}
+.tier b{display:block;font-size:44px;font-weight:800;letter-spacing:-.03em;margin:8px 0 2px;color:var(--navy)}
+.tier p{color:var(--mut);font-size:16px}
+.tier.main{border-color:var(--blue);background:var(--pale)}
+.tier .when{margin-top:auto;padding-top:18px;font-weight:700;font-size:14px;color:var(--blue)}
+@media(max-width:900px){.price .tiers{grid-template-columns:1fr}}
+</style>
+<section class="sec price" id="price"><div class="wrap">
+ <h2 data-de="Erst kostenlos testen. Später auf Rezept.">Try it free first. Later on prescription.</h2>
+ <p class="lead" data-de="Zuerst ein Abo, um Nachfrage und Zahlungsbereitschaft zu prüfen. Langfristig soll Dexi als digitale Gesundheitsanwendung (DiGA) von der Krankenkasse bezahlt werden.">First a subscription, to test demand and willingness to pay. In the long run, Dexi aims to be paid for by health insurance as a digital health application (DiGA).</p>
+ <div class="tiers">
+  <div class="tier"><small data-de="Zum Start">To start</small><b data-de="1 Monat">1 month</b><p data-de="kostenlos testen, alle Funktionen, keine Zahlungsdaten nötig">free trial, every feature, no payment details needed</p></div>
+  <div class="tier main"><small data-de="Danach">Then</small><b data-de="4,99 €">€4.99</b><p data-de="im Monat, monatlich kündbar">a month, cancel any month</p><p class="when" data-de="Erste Phase">Stage one</p></div>
+  <div class="tier"><small data-de="Geplant">Planned</small><b>DiGA</b><p data-de="auf Rezept, bezahlt von der gesetzlichen Krankenkasse, nach Zertifizierung als Medizinprodukt und Studie zum Nutzen">on prescription, paid by statutory health insurance, after certification as a medical device and a study of its benefit</p><p class="when" data-de="Ab Jahr 3 geplant">Planned from year 3</p></div>
+ </div>
+</div></section>
+
+<style>
+.ev{background:#f6f9fc}
+.ev .cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;margin-top:44px}
+.src{border-top:2px solid var(--navy)}
+.src div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.src b{font-size:15px}.src p{color:var(--mut);font-size:16px}
+.not{background:#fff;border-radius:20px;padding:28px;border:2px solid var(--line);align-self:start}
+.not h3{margin-bottom:14px}
+.not li{margin:10px 0;color:var(--mut)}
+@media(max-width:900px){.ev .cols{grid-template-columns:1fr}.src div{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="sec ev" id="evidence"><div class="wrap">
+ <h2 data-de="Was die Forschung sagt, ehrlich zusammengefasst.">What research says, summed up honestly.</h2>
+ <p class="lead" data-de="Dexi baut auf Studien zu Heimtraining, digitalem Training und Gamification auf. Ob Dexi selbst hilft, muss erst noch klinisch geprüft werden.">Dexi builds on studies of home training, digital training and gamification. Whether Dexi itself helps still has to be tested clinically.</p>
+ <div class="cols">
+  <div class="src">
+   <div><b>Kamm et al. 2015</b><p data-de="Gezieltes Heimtraining verbesserte die Fingerfertigkeit und Alltagsaufgaben bei mittelgradig eingeschränkten MS-Patient:innen.">Targeted home training improved manual dexterity and related daily activities in moderately impaired people with MS.</p></div>
+   <div><b>Van Beek et al. 2024</b><p data-de="Tablet-Training für die Fingerfertigkeit war machbar, war der Kontrollgruppe beim Hauptziel aber nicht überlegen.">Tablet-based dexterity training was feasible, but did not beat the control group on the main outcome.</p></div>
+   <div><b>Van Beek et al. 2020</b><p data-de="Erste Hinweise auf Machbarkeit, Bedienbarkeit und Durchhalten bei einer Tablet-App zu Hause.">Early evidence on feasibility, usability and adherence for a home tablet app.</p></div>
+   <div><b>Johnson et al. 2016</b><p data-de="Gamification kann Gesundheitsverhalten fördern, die Ergebnisse sind aber gemischt.">Gamification can support health behaviour, but results are mixed.</p></div>
+   <div><b>NICE 2022</b><p data-de="Empfiehlt individuelles Fatigue-Management, körperliche Aktivität, Energie einteilen und Achtsamkeit.">Recommends individual fatigue management, physical activity, pacing energy and mindfulness.</p></div>
+  </div>
+  <div class="not"><h3 data-de="Was wir nicht behaupten">What we do not claim</h3><ul>
+   <li data-de="Dexi heilt nichts und ersetzt keine Therapie.">Dexi does not cure anything and does not replace therapy.</li>
+   <li data-de="Spiele messen keine Symptome und stellen keine Diagnose.">Games measure no symptoms and make no diagnosis.</li>
+   <li data-de="Die Übungen werden noch mit Ergo- und Physiotherapeut:innen geprüft.">The exercises are still being reviewed with occupational therapists and physiotherapists.</li>
+   <li data-de="Ein Nutzen von Dexi muss erst in Studien gezeigt werden.">Any benefit of Dexi still has to be shown in studies.</li></ul></div>
+ </div>
+</div></section>
+
+<style>
+.diff .row3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.diff .c{border-radius:18px;padding:22px;background:#f1f5fa}
+.diff .c small{font-weight:700;color:var(--mut);font-size:13px}
+.diff .c p{margin-top:8px;font-size:16px}
+.diff .c.d{background:var(--or);color:#2b1500}.diff .c.d small{color:#5a2e00}
+@media(max-width:900px){.diff .row3{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.diff .row3{grid-template-columns:1fr}}
+</style>
+<section class="sec diff" id="diff"><div class="wrap">
+ <h2 data-de="Was Dexi anders macht.">What makes Dexi different.</h2>
+ <div class="row3">
+  <div class="c"><small data-de="Übungs-Apps ohne MS-Fokus">Exercise apps without an MS focus</small><p data-de="Allgemeine Übungen, nicht auf Fatigue und schwankende Beschwerden ausgelegt.">General exercises, not built around fatigue and changing symptoms.</p></div>
+  <div class="c"><small data-de="MS-Management-Apps">MS management apps</small><p data-de="Stark bei Symptomtagebuch und Wissen, Handtraining steht nicht im Mittelpunkt.">Strong on symptom tracking and education, hand training is not the focus.</p></div>
+  <div class="c"><small data-de="MS-Reha-Apps">MS rehab apps</small><p data-de="Große Übungsbibliotheken oder Gehirntraining, wenig spielerisch beim Handtraining.">Large exercise libraries or brain training, little play in hand training.</p></div>
+  <div class="c d"><small>Dexi</small><p data-de="Handtraining speziell für MS, persönlich angepasst, mit Gamification ohne Druck.">Hand training made for MS, personally adapted, with pressure-free gamification.</p></div>
+ </div>
+</div></section>
+
+<style>
+.team{background:var(--pale)}
+.roles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.roles div{background:#fff;border-radius:18px;padding:22px}
+.roles b{display:block;font-size:22px;font-weight:800;color:var(--blue)}
+.roles p{margin-top:8px;color:var(--mut);font-size:15.5px}
+.need{margin-top:22px;font-size:16px}
+@media(max-width:900px){.roles{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.roles{grid-template-columns:1fr}}
+</style>
+<section class="sec team" id="team"><div class="wrap">
+ <h2 data-de="Ein Studententeam aus Münster und Aachen.">A student team from Münster and Aachen.</h2>
+ <p class="lead" data-de="Dexi entsteht als Gruppenprojekt (Team 9) an der Universität Münster. Ein Teammitglied lebt selbst mit MS.">Dexi is a group project (Team 9) at the University of Münster. One team member lives with MS.</p>
+ <div class="roles">
+  <div><b>CEO</b><p data-de="Vision, Geschäftsmodell, Finanzierung, Partnerschaften mit Krankenkassen und Investoren">Vision, business model, funding, partnerships with insurers and investors</p></div>
+  <div><b>CTO</b><p data-de="App und Mini-Spiele, Sensoren, Datensicherheit und Datenschutz">App and mini-games, sensors, data security and privacy</p></div>
+  <div><b>CMO</b><p data-de="Marke, Social Media und App-Stores, Feedback in Verbesserungen umsetzen">Brand, social media and app stores, turning feedback into improvements</p></div>
+  <div><b>CCO</b><p data-de="Übungen mit Therapeut:innen, Sicherheit und Evidenz, Pilotstudien">Exercises with therapists, safety and evidence, pilot studies</p></div>
+ </div>
+ <p class="need" data-de="Noch gesucht: klinische Beratung, Mobile- und Game-Entwicklung, UX-Design, Expertise für Regulierung und Datenschutz.">Still looking for: clinical advice, mobile and game development, UX design, regulatory and data protection expertise.</p>
+</div></section>
+
+<style>
+.final{background:var(--navy);color:#fff;text-align:center}
+.final h2{max-width:22ch;margin:0 auto}
+.final .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+footer{background:#071a40;color:#b8c8e0;font-size:14.5px;padding:36px 0}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px}
+footer b{color:#fff}
+footer p{margin-top:6px}
+@media(max-width:800px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<section class="sec final"><div class="wrap">
+ <h2 data-de="Probier die Tages-Challenge selbst aus.">Try the daily challenge yourself.</h2>
+ <div class="cta"><a class="btn p" href="index.html" id="openfull2" data-de="App öffnen">Open the app</a><a class="btn s" href="index.html#games" data-de="Gleich die Spiele spielen">Play the games now</a></div>
+</div></section>
+<footer><div class="wrap">
+ <div><b>Dexi</b><p data-de="Prototyp aus einem Uni-Projekt an der Universität Münster. Kein Medizinprodukt. Dexi ersetzt keine ärztliche Beratung, Diagnose oder Therapie. Im Notfall 112 wählen.">Prototype from a university project at the University of Münster. Not a medical device. Dexi does not replace medical advice, diagnosis or therapy. In an emergency, call 112.</p></div>
+ <div><b data-de="Datenschutz">Privacy</b><p data-de="Keine Cookies, kein Tracking. Mit Konto wird dein Fortschritt unter deinem Benutzernamen auf dem Dexi-Server gespeichert, das Passwort nur verschlüsselt. Ohne Konto bleibt alles in deinem Browser. Konto und Daten lassen sich im Profil jederzeit löschen.">No cookies, no tracking. With an account, your progress is saved on the Dexi server under your username, the password only in encrypted form. Without an account, everything stays in your browser. You can delete your account and data in your profile at any time.</p></div>
+</div></footer>
+</div>
+
+<script>
+{
+const KEY='dexi.app.v5';
+const els=[...document.querySelectorAll('[data-de]')];
+els.forEach(e=>e.dataset.en=e.innerHTML);
+const frame=document.getElementById('appf');
+let lang='en';
+try{const s=localStorage.getItem('dexi.lang');if(s==='de'||s==='en')lang=s}catch(e){}
+try{if(!localStorage.getItem('dexi.lang')&&(navigator.language||'').toLowerCase().startsWith('de'))lang='de'}catch(e){}
+function setLang(l){lang=l;document.documentElement.lang=l;els.forEach(e=>e.innerHTML=l==='de'?e.dataset.de:e.dataset.en);
+ document.querySelectorAll('.lg button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+ try{localStorage.setItem('dexi.lang',l)}catch(e){}
+ try{const st=JSON.parse(localStorage.getItem(KEY)||'null');if(st){st.lang=l;localStorage.setItem(KEY,JSON.stringify(st))}}catch(e){}
+ try{frame.contentWindow.location.hash=l}catch(e){frame.src='index.html#'+l}}
+document.querySelectorAll('.lg button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+frame.addEventListener('load',()=>{try{frame.contentWindow.location.hash!=='#'+lang&&(frame.contentWindow.location.hash=lang)}catch(e){}});
+setLang(lang);
+}
+</script>
+</body>
+</html>

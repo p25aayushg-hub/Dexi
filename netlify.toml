@@ -1,0 +1,20 @@
+# Netlify settings: the website is the folder itself, the backend is in netlify/functions
+[build]
+  publish = "."
+  functions = "netlify/functions"
+  command = "echo 'no build step'"
+
+[functions]
+  node_bundler = "esbuild"
+
+# keep backend source and data out of the public website
+[[redirects]]
+  from = "/backend/*"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/tools/*"
+  to = "/404.html"
+  status = 404
+  force = true
