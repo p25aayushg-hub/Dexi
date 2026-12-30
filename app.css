@@ -587,3 +587,11 @@ html.web #auth{padding-top:9vh}
 .cobar i{display:block;height:100%;width:0;background:#a0643b;border-radius:99px;transition:width .2s}
 @media (prefers-reduced-motion: reduce){#skier.hurt{animation:none}}
 .ice.ava{background:#f4f9ff}.ice.ava svg{overflow:visible}
+
+/* Echtes Handy (html.real): keine gemalte Statusleiste/Insel/Home-Balken, Seite steht fest, kein Gummiband-Scrollen */
+html.real .island,html.real .sbar,html.real .homebar{display:none!important}
+html.real #splash .art{margin-top:16px}
+html,body{overscroll-behavior:none}
+html.real,html.real body{position:fixed;inset:0;width:100%;height:100%;overflow:hidden}
+.scrl,#sheet,#side,.gbody,#msc{overscroll-behavior:contain}
+button,a,.big,.chip,#game{touch-action:manipulation}

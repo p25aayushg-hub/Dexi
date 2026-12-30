@@ -1204,13 +1204,24 @@ function startJourney(){show('mapv');buildMap();mapTop();$('mcard').className='o
 
 /* Größe: auf dem Handy Vollbild, sonst iPhone-Rahmen */
 function fit(){const web=innerWidth>=900&&innerHeight>=560,mob=!web&&innerWidth<=520,de=document.documentElement;de.classList.toggle('web',web);de.classList.toggle('mob',mob);
+ /* echtes Handy: keine gemalte Statusleiste, das Handy hat seine eigene */
+ const real=mob&&!/[#&]frame\b/.test(location.hash)&&(('ontouchstart' in window)||(window.matchMedia&&matchMedia('(pointer: coarse)').matches));de.classList.toggle('real',real);
  if(web){scr.style.setProperty('--h',innerHeight+'px');scr.style.setProperty('--top','26px');$('phone').style.transform='none';$('pbox').style.width=innerWidth+'px';$('pbox').style.height=innerHeight+'px';
   const nz=Math.max(1,Math.min(1.45,(innerWidth-248)/390));if(Math.abs(nz-MZ)>.01){MZ=nz;scr.style.setProperty('--mz',MZ)}try{drawSide()}catch(e){}return}
  if(MZ!==1){MZ=1;scr.style.setProperty('--mz',1)}
- if(mob){const s=innerWidth/390,h=innerHeight/s;scr.style.setProperty('--h',h+'px');scr.style.setProperty('--top','62px');$('phone').style.transform=`scale(${s})`;$('pbox').style.width=innerWidth+'px';$('pbox').style.height=innerHeight+'px'}
+ if(mob){const s=innerWidth/390,h=innerHeight/s;scr.style.setProperty('--h',h+'px');scr.style.setProperty('--top',real?'16px':'62px');$('phone').style.transform=`scale(${s})`;$('pbox').style.width=innerWidth+'px';$('pbox').style.height=innerHeight+'px'}
  else{const s=Math.min(1,(innerHeight-32)/868,(innerWidth-32)/414);scr.style.setProperty('--h','844px');scr.style.setProperty('--top','62px');$('phone').style.transform=`scale(${s})`;$('pbox').style.width=414*s+'px';$('pbox').style.height=868*s+'px'}}
 scr.addEventListener('scroll',()=>{scr.scrollTop=0;scr.scrollLeft=0});
 const ro=new ResizeObserver(fit);ro.observe(document.body);fit();
+window.addEventListener('resize',fit);window.addEventListener('orientationchange',()=>setTimeout(fit,250));
+try{window.visualViewport&&visualViewport.addEventListener('resize',fit)}catch(e){}
+/* Auf dem Handy darf nur scrollen, was wirklich scrollen kann (Seiten, Karte, Listen). Sonst bleibt der Bildschirm stehen:
+   kein Wackeln beim Spielen, keine Browser-Leisten, die auf- und zugehen. */
+document.addEventListener('touchmove',e=>{if(e.touches&&e.touches.length>1)return;let el=e.target;
+ while(el&&el.nodeType===1&&el!==document.body){const cs=getComputedStyle(el);
+  if(/(auto|scroll)/.test(cs.overflowY+cs.overflowX)&&(el.scrollHeight>el.clientHeight+1||el.scrollWidth>el.clientWidth+1))return;el=el.parentElement}
+ if(e.cancelable)e.preventDefault()},{passive:false});
+document.addEventListener('gesturestart',e=>e.preventDefault());
 
 /* Start */
 try{API.demo=localStorage.getItem('dexi.demo')==='1'}catch(e){}
