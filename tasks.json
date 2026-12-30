@@ -415,14 +415,18 @@
 "minL": 2,
 "nutzen": "Reaktion, Handgelenk",
 "sup": [
-"fat"
+"fat",
+"hand"
 ],
 "ruhe": "nein",
-"proto": "geplant (Bewegungssensor)",
+"proto": "spielbar",
 "quelle": "Dexi_Mini_Games.docx",
-"game": "",
-"tal": 0,
-"tr": null,
+"game": "avalanche",
+"tal": 1,
+"tr": [
+"Reaktion, Handgelenk",
+"Reaction, wrist"
+],
 "co": [],
 "hitze": "ja",
 "diag": "alle"
@@ -458,7 +462,7 @@
 {
 "id": "S16",
 "kat": "Spiel",
-"ic": "hand",
+"ic": "coffee",
 "t": [
 "Ruhige Hand",
 "Steady Hand"
@@ -471,14 +475,18 @@
 "minL": 1,
 "nutzen": "Ruhe in der Hand",
 "sup": [
-"str"
+"str",
+"hand"
 ],
 "ruhe": "nein",
-"proto": "geplant (Bewegungssensor)",
+"proto": "spielbar",
 "quelle": "Dexi_Mini_Games.docx",
-"game": "",
-"tal": 0,
-"tr": null,
+"game": "cocoa",
+"tal": 2,
+"tr": [
+"Ruhige Hand, Handgelenk",
+"Steady hand, wrist"
+],
 "co": [],
 "hitze": "ja",
 "diag": "alle"
@@ -499,14 +507,50 @@
 "minL": 1,
 "nutzen": "Ruhe, ruhige Hände",
 "sup": [
-"str"
+"str",
+"hand"
 ],
 "ruhe": "nein",
-"proto": "geplant (Bewegungssensor)",
+"proto": "spielbar",
 "quelle": "Dexi_Mini_Games.docx",
-"game": "",
-"tal": 0,
-"tr": null,
+"game": "lakeflat",
+"tal": 3,
+"tr": [
+"Ruhe, ruhige Hände",
+"Calm, steady hands"
+],
+"co": [],
+"hitze": "ja",
+"diag": "alle"
+},
+{
+"id": "S18",
+"kat": "Spiel",
+"ic": "circle-dot",
+"t": [
+"Alpen-Flipper",
+"Alpine Pinball"
+],
+"d": [
+"Tippe links oder rechts für die Flipper, neig das Handy zum Lenken und schüttle es für einen Schubs.",
+"Tap left or right to flip, tilt the phone to steer and shake it for a nudge."
+],
+"min": 3,
+"minL": 2,
+"nutzen": "Reaktion, Tippen, Handgelenk",
+"sup": [
+"hand",
+"fat"
+],
+"ruhe": "nein",
+"proto": "spielbar",
+"quelle": "Dexi_Mini_Games.docx",
+"game": "pinball",
+"tal": 1,
+"tr": [
+"Reaktion, Tippen, Handgelenk",
+"Reaction, tapping, wrist"
+],
 "co": [],
 "hitze": "ja",
 "diag": "alle"
